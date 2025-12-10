@@ -12,30 +12,30 @@
   <!-- Core Project Badges -->
   <img src="https://img.shields.io/badge/Project-WiFi_3D_Fusion-blue?style=flat&logo=github" alt="Project"/>
   <img src="https://img.shields.io/badge/DISCLAIMER-Research_Only⚠️-critical?style=flat&logo=exclamation&logoColor=white" alt="Disclaimer"/>
-  <a href="https://deepwiki.org/MaliosDark/wifi-3d-fusion/" target="_blank" rel="noopener noreferrer">
+  <a href="https://deepwiki.org/davidakpele/wifi-3d-fusion/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/CLICK_FOR_EXTENDED_README_>>>>>>_DeepWiki_<<<<<-0A7EEE?style=flat&logo=readthedocs&logoColor=white" alt="DeepWiki Documentation"/>
   </a>
-  <a href="https://github.com/MaliosDark/wifi-3d-fusion/blob/main/LICENSE">
+  <a href="https://github.com/davidakpele/wifi-3d-fusion/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/License-GPL--2.0-informational?style=flat" alt="GPL-2.0 License"/>
   </a>
 </p>
 
 <p align="center">
   <!-- GitHub Stats -->
-  <a href="https://github.com/MaliosDark/wifi-3d-fusion/stargazers">
-    <img src="https://img.shields.io/github/stars/MaliosDark/wifi-3d-fusion?style=flat&logo=github" alt="GitHub Stars"/>
+  <a href="https://github.com/davidakpele/wifi-3d-fusion/stargazers">
+    <img src="https://img.shields.io/github/stars/davidakpele/wifi-3d-fusion?style=flat&logo=github" alt="GitHub Stars"/>
   </a>
-  <a href="https://github.com/MaliosDark/wifi-3d-fusion/network/members">
-    <img src="https://img.shields.io/github/forks/MaliosDark/wifi-3d-fusion?style=flat&logo=github" alt="GitHub Forks"/>
+  <a href="https://github.com/davidakpele/wifi-3d-fusion/network/members">
+    <img src="https://img.shields.io/github/forks/davidakpele/wifi-3d-fusion?style=flat&logo=github" alt="GitHub Forks"/>
   </a>
-  <a href="https://github.com/MaliosDark/wifi-3d-fusion/watchers">
-    <img src="https://img.shields.io/github/watchers/MaliosDark/wifi-3d-fusion?style=flat&logo=github" alt="Watchers"/>
+  <a href="https://github.com/davidakpele/wifi-3d-fusion/watchers">
+    <img src="https://img.shields.io/github/watchers/davidakpele/wifi-3d-fusion?style=flat&logo=github" alt="Watchers"/>
   </a>
-  <a href="https://github.com/MaliosDark/wifi-3d-fusion/issues">
-    <img src="https://img.shields.io/github/issues/MaliosDark/wifi-3d-fusion?style=flat" alt="Open Issues"/>
+  <a href="https://github.com/davidakpele/wifi-3d-fusion/issues">
+    <img src="https://img.shields.io/github/issues/davidakpele/wifi-3d-fusion?style=flat" alt="Open Issues"/>
   </a>
-  <img src="https://img.shields.io/github/last-commit/MaliosDark/wifi-3d-fusion?style=flat" alt="Last Commit"/>
-  <img src="https://img.shields.io/github/commit-activity/y/MaliosDark/wifi-3d-fusion?style=flat" alt="Commit Activity"/>
+  <img src="https://img.shields.io/github/last-commit/davidakpele/wifi-3d-fusion?style=flat" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/commit-activity/y/davidakpele/wifi-3d-fusion?style=flat" alt="Commit Activity"/>
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@
 
 This monorepo is production-oriented: robust CSI ingestion from **local Wi-Fi** (ESP32-CSI via UDP, or **Nexmon** via `tcpdump` + `csiread`), a realtime movement detector, and a 3D viewer.
 
-> **Explore More**: The DeepWiki page offers an extended README with additional setup guides, advanced configurations, and community contributions. **[Click Here](https://deepwiki.org/MaliosDark/wifi-3d-fusion/)**
+> **Explore More**: The DeepWiki page offers an extended README with additional setup guides, advanced configurations, and community contributions. **[Click Here](https://deepwiki.org/davidakpele/wifi-3d-fusion/)**
 
 ---
 
@@ -283,7 +283,7 @@ flowchart TD
 ### Complete Installation
 ```bash
 # Clone repository
-git clone https://github.com/MaliosDark/wifi-3d-fusion.git
+git clone https://github.com/davidakpele/wifi-3d-fusion.git
 cd wifi-3d-fusion
 
 # Install all dependencies and setup environment
@@ -917,7 +917,7 @@ have explicit permission and authorization.
 ────────────────────────────────────────────────────────────────────────────
 
 ⚠️  LIMITATION OF LIABILITY:
-- The author (MaliosDark) is NOT responsible for misuse, illegal activities,
+- The author (davidakpele) is NOT responsible for misuse, illegal activities,
   or any damages arising from this software.
 - By downloading, compiling, or executing this project, you accept full
   responsibility for compliance with all applicable laws.
@@ -946,18 +946,18 @@ have explicit permission and authorization.
 
 ## Star History
 
-<a href="https://www.star-history.com/#MaliosDark/wifi-3d-fusion&Date">
+<a href="https://www.star-history.com/#davidakpele/wifi-3d-fusion&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=MaliosDark/wifi-3d-fusion&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=MaliosDark/wifi-3d-fusion&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=MaliosDark/wifi-3d-fusion&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=davidakpele/wifi-3d-fusion&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=davidakpele/wifi-3d-fusion&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=davidakpele/wifi-3d-fusion&type=Date" />
  </picture>
 </a>
 
 
 <!-- ========= Full-width animated visitor counter (Moe Counter) ========= -->
 <p align="center">
-  <img src="https://count.getloli.com/@MaliosDark.wifi-3d-fusion?theme=moebooru" width="100%" alt="Visitors • animated counter"/>
+  <img src="https://count.getloli.com/@davidakpele.wifi-3d-fusion?theme=moebooru" width="100%" alt="Visitors • animated counter"/>
 </p>
 
 ## 📚 Citations / Upstreams
